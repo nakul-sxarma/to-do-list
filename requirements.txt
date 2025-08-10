@@ -1,0 +1,11 @@
+# Python To-Do List Application Requirements
+# This application uses only built-in Python libraries
+
+# Core Python (3.6+)
+# tkinter - GUI framework (included with Python)
+# No external dependencies required!
+
+# Optional development tools (uncomment if needed):
+# pylint>=2.0.0      # Code linting
+# black>=21.0.0      # Code formatting
+# pytest>=6.0.0     # Testing framework
